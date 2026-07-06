@@ -1,0 +1,23 @@
+[project]
+name = "vibe-road-safety-agent"
+version = "0.1.0"
+description = "Antigravity-ready road safety agent with a single MCP analyze_intersection tool."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Hackathon Team" },
+]
+dependencies = [
+    "pandas>=2.0",
+]
+
+[project.scripts]
+road-safety-agent = "road_safety_agent.cli:main"
+road-safety-mcp = "road_safety_agent.mcp_server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["road_safety_agent*"]

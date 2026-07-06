@@ -1,0 +1,36 @@
+{
+  "location": {
+    "lat": 47.169722,
+    "lon": 27.576522
+  },
+  "visual_findings": [
+    {
+      "signal": "complex_roundabout_geometry",
+      "confidence": 0.93,
+      "evidence": "Large multi-arm roundabout with splitter islands, dense lane markings, and several entry and exit decisions visible.",
+      "risk_weight": 6,
+      "limitation": "Single overhead image cannot confirm actual yielding behavior, speeds, or signal timing."
+    },
+    {
+      "signal": "multi_lane_weaving",
+      "confidence": 0.9,
+      "evidence": "Several circulating and approach lanes require drivers to choose lanes and change position around the roundabout.",
+      "risk_weight": 5,
+      "limitation": "Lane-change frequency and driver compliance need field or video validation."
+    },
+    {
+      "signal": "pedestrian_crossing_complexity",
+      "confidence": 0.87,
+      "evidence": "Wide zebra crossings are visible across multiple approaches, with long pedestrian exposure distances.",
+      "risk_weight": 5,
+      "limitation": "The image does not show pedestrian volumes, crossing signals, or whether refuge areas are actively protected."
+    },
+    {
+      "signal": "transit_or_center_corridor_conflict",
+      "confidence": 0.72,
+      "evidence": "A straight central corridor or track-like alignment crosses the middle of the roundabout area.",
+      "risk_weight": 4,
+      "limitation": "The image alone cannot confirm the corridor mode, frequency, or operational priority."
+    }
+  ]
+}

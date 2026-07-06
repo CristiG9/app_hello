@@ -1,0 +1,6 @@
+[mcp_servers.road-safety-agent]
+command = "py"
+args = [
+    "-m",
+    "road_safety_agent.mcp_server",
+]

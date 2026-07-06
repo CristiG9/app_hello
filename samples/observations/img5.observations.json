@@ -1,0 +1,43 @@
+{
+  "location": {
+    "lat": 47.126256,
+    "lon": 27.632341
+  },
+  "visual_findings": [
+    {
+      "signal": "skewed_t_junction_geometry",
+      "confidence": 0.86,
+      "evidence": "The image shows a side road joining a wider main road at a skewed angle, creating turning and yielding conflict points.",
+      "risk_weight": 5,
+      "limitation": "Single overhead image cannot confirm priority control, vehicle speeds, or driver yielding behavior."
+    },
+    {
+      "signal": "missing_visible_pedestrian_crossing",
+      "confidence": 0.82,
+      "evidence": "No marked zebra crossing or protected pedestrian crossing is visible near the junction despite nearby houses and roadside access.",
+      "risk_weight": 5,
+      "limitation": "Small or faded markings may be difficult to detect at this image resolution."
+    },
+    {
+      "signal": "unclear_lane_and_edge_markings",
+      "confidence": 0.78,
+      "evidence": "Lane centerlines, edge lines, and junction guidance markings appear faint or absent on the main road and side-road approach.",
+      "risk_weight": 4,
+      "limitation": "Image quality and seasonal lighting may make markings look less visible than they are in the field."
+    },
+    {
+      "signal": "parking_and_access_near_conflict_area",
+      "confidence": 0.74,
+      "evidence": "Several vehicles and driveway or property access points are close to the junction, adding turning and visibility complexity.",
+      "risk_weight": 3,
+      "limitation": "The image does not show whether vehicles are parked, stopped temporarily, or moving."
+    },
+    {
+      "signal": "possible_sightline_obstruction",
+      "confidence": 0.66,
+      "evidence": "Buildings, boundary walls, and roadside vegetation sit close to the approaches and may reduce visibility at the side-road entry.",
+      "risk_weight": 3,
+      "limitation": "Sight distance needs field validation from driver eye height."
+    }
+  ]
+}

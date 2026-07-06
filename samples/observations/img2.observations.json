@@ -1,0 +1,36 @@
+{
+  "location": {
+    "lat": 47.169722,
+    "lon": 27.576522
+  },
+  "visual_findings": [
+    {
+      "signal": "complex_roundabout_geometry",
+      "confidence": 0.92,
+      "evidence": "Image interpreter observes a large roundabout with splitter islands, lane arrows, and many approaches.",
+      "risk_weight": 6,
+      "limitation": "Satellite image cannot prove actual yielding or speed behavior."
+    },
+    {
+      "signal": "multi_lane_weaving",
+      "confidence": 0.88,
+      "evidence": "Traffic circulates across several marked lanes with multiple lane-change decisions.",
+      "risk_weight": 5,
+      "limitation": "Lane-change behavior needs field or video validation."
+    },
+    {
+      "signal": "pedestrian_crossing_complexity",
+      "confidence": 0.86,
+      "evidence": "Wide zebra crossings are visible across several approaches.",
+      "risk_weight": 5,
+      "limitation": "Crossing protection and signal phase are not visible from this image alone."
+    },
+    {
+      "signal": "transit_or_center_corridor_conflict",
+      "confidence": 0.68,
+      "evidence": "A center corridor crosses the roundabout area, increasing conflict complexity.",
+      "risk_weight": 4,
+      "limitation": "Mode and operational status require local validation."
+    }
+  ]
+}

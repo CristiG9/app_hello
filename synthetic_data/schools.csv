@@ -1,0 +1,21 @@
+school_id,school_name,latitude,longitude,school_type,nearest_segment_id
+SCH001,Biroul Investitii,47.174324,27.57333,university,SEG010
+SCH002,Centrul Cultural al Americii Latine si Caraibelor,47.175303,27.572216,university,SEG099
+SCH003,Centrul de Limbi Moderne si Integrare Culturala Grigore T. Popa,47.164937,27.578407,university,SEG002
+SCH004,Colegiul National,47.166842,27.578122,school,SEG006
+SCH005,"Colegiul National ""Costache Negruzzi""",47.173566,27.569699,school,SEG010
+SCH006,"Colegiul National ""Mihai Eminescu""",47.172868,27.581752,school,SEG061
+SCH007,Colegiul National Costache Negruzzi,47.173273,27.569469,school,SEG010
+SCH008,Colegiul National Emil Racovita,47.149058,27.587446,school,SEG023
+SCH009,Colegiul National Garabet Ibraileanu,47.180164,27.569894,school,SEG059
+SCH010,Colegiul National Mihai Eminescu,47.172461,27.581494,school,SEG061
+SCH011,Colegiul Pedagogic,47.201077,27.540803,school,SEG097
+SCH012,Colegiul Richard Wurmbrand,47.157888,27.599799,school,SEG067
+SCH013,"Colegiul Tehnic ""Ioan C. Stefanescu""",47.143763,27.598237,school,SEG028
+SCH014,Colegiul Tehnic Gheorghe Asachi,47.182076,27.569935,school,SEG059
+SCH015,Colegiul Tehnic Mihail Sturdza,47.141523,27.601461,school,SEG027
+SCH016,"Colegiul national de arta ""Octav Bancila""",47.16532,27.585863,school,SEG007
+SCH017,Colegiul tehnic Ion Holban,47.148118,27.575629,school,SEG126
+SCH018,Control Financiar Preventiv,47.174158,27.573177,university,SEG010
+SCH019,Departamentul de Limba Romana pentru studenti straini,47.175272,27.572346,university,SEG099
+SCH020,Directia Financiar Contabila,47.174136,27.573079,university,SEG010

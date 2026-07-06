@@ -1,0 +1,23 @@
+location_id,location_name,location_type,latitude,longitude,population,area_km2
+LOC001,Iasi,city,47.1585,27.6014,290422,93.9
+LOC002,Copou,neighborhood,47.1754,27.5702,21600,6.5
+LOC003,Ticau,neighborhood,47.1718,27.5984,8600,2.4
+LOC004,Tatarasi,neighborhood,47.1668,27.6331,31800,9.1
+LOC005,Nicolina,neighborhood,47.1445,27.5902,27800,7.3
+LOC006,Pacurari,neighborhood,47.1782,27.5558,16800,5.1
+LOC007,Galata,neighborhood,47.1424,27.6117,15200,5.9
+LOC008,Centru,neighborhood,47.1609,27.5889,12400,3.1
+LOC009,Alexandru cel Bun,neighborhood,47.1604,27.5663,23600,5.4
+LOC010,Podu Ros,neighborhood,47.1519,27.5934,9400,2.2
+LOC011,Bucium,neighborhood,47.1288,27.6195,12100,12.4
+LOC012,CUG,neighborhood,47.1265,27.5798,10800,4.9
+LOC013,Dacia,neighborhood,47.1734,27.5538,14200,4.0
+LOC014,Mircea cel Batran,neighborhood,47.1692,27.5619,11100,3.7
+LOC015,Miroslava,commune,47.1443,27.5174,17900,68.4
+LOC016,Tomesti,commune,47.1387,27.6938,12900,33.7
+LOC017,Rediu,commune,47.1862,27.5147,8350,24.3
+LOC018,Holboca,commune,47.1552,27.7061,12350,57.5
+LOC019,Ciurea,commune,47.1097,27.5697,14800,48.1
+LOC020,Lunca Cetatuii,commune,47.0961,27.5958,6900,18.6
+LOC021,Valea Lupului,commune,47.1771,27.5084,12100,17.1
+LOC022,Letcani,commune,47.1804,27.5356,8150,29.8

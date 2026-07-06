@@ -1,0 +1,14 @@
+Ideal Agentic MCP Tools Architecture
+
+1. Discovery Tools (The "Index")
+- list_intersections(): Returns a lightweight list of all intersections (e.g., INT004: Soseaua Pacurari x Strada Canta).
+- get_intersection_details(intersection_id): Returns the exact coordinates (lat/lon) and base metadata for a specific intersection.
+
+2. Context & Visual Tools
+- fetch_satellite_image(lat, lon): Downloads the Google Static Map for the coordinates and returns the local file path.
+
+3. Drill-Down Data Tools (The "Specialist Agents")
+- get_crash_history(lat, lon, radius_meters): Returns only the rows from crashes.csv that happened near that intersection.
+- get_citizen_reports(lat, lon, radius_meters): Returns complaints and reports from citizen_reports.csv for that area.
+- get_traffic_data(lat, lon, radius_meters): Returns vehicle and pedestrian flow counts from traffic_counts.csv.
+- get_infrastructure_context(lat, lon, radius_meters): Returns a combined summary of road_segments, road_assets, schools, and transport_stops near the intersection.

@@ -1,0 +1,40 @@
+Romania Road Safety Real-Source Validation Report
+Generated at: 2026-06-30T15:45:11.739132+03:00
+Seed: 42
+Google calls used this run: 0
+Weather source: Open-Meteo Archive API
+
+[PASS] Dataset count: 12 CSV datasets staged
+[PASS] Locations count: 22 locations
+[PASS] Roads count: 36 roads
+[PASS] Segments count: 135 segments
+[PASS] Intersections count: 70 intersections
+[PASS] Schools count: 20 schools
+[PASS] Stops count: 50 stops
+[PASS] Road assets count: 240 assets
+[PASS] Weather count: 30624 weather rows
+[PASS] Crash count: 312 crashes
+[PASS] Traffic count: 930 traffic rows
+[PASS] Citizen reports count: 176 reports
+[PASS] Inspection photos count: 80 photos
+[PASS] Road foreign keys: All segments reference existing roads
+[PASS] School foreign keys: All schools map to a known segment
+[PASS] Weather foreign keys: All weather rows map to a known location
+[PASS] Crash linkage: Each crash maps to exactly one segment or intersection
+[PASS] Traffic linkage: Each traffic row maps to exactly one segment or intersection
+[PASS] Coordinate bounds: All coordinates fall inside bbox 47.08,27.48,47.23,27.74
+[PASS] Crash-weather alignment: 312/312 crashes matched within +/-1h
+
+Row counts
+- locations.csv: 22
+- roads.csv: 36
+- road_segments.csv: 135
+- intersections.csv: 70
+- crashes.csv: 312
+- traffic_counts.csv: 930
+- weather.csv: 30624
+- schools.csv: 20
+- public_transport_stops.csv: 50
+- citizen_reports.csv: 176
+- inspection_photos.csv: 80
+- road_assets.csv: 240

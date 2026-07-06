@@ -1,0 +1,37 @@
+road_id,road_name,road_type,total_length_km,surface_type
+ROAD001,Bulevardul Stefan cel Mare si Sfant,municipal,1.08,asphalt
+ROAD002,Bulevardul Independentei,national,1.31,asphalt
+ROAD003,Strada Pacurari,national,3.26,asphalt
+ROAD004,Soseaua Nicolina,municipal,7.2,asphalt
+ROAD005,Bulevardul Socola,national,2.85,asphalt
+ROAD006,Soseaua Bucium,national,11.53,asphalt
+ROAD007,Strada Tatarasi,municipal,0.64,asphalt
+ROAD008,Bulevardul Tudor Vladimirescu,national,4.66,asphalt
+ROAD009,Strada Palat,county,0.96,asphalt
+ROAD010,Splai Bahlui Mal Drept,county,1.4,asphalt
+ROAD011,Splai Bahlui Mal Stang,municipal,2.41,asphalt
+ROAD012,Bulevardul Poitiers,county,5.29,asphalt
+ROAD013,Strada Sararie,county,2.77,asphalt
+ROAD014,Strada Arcu,county,0.48,asphalt
+ROAD015,Strada Cuza Voda,local,1.61,asphalt
+ROAD016,Strada Elena Doamna,local,1.4,asphalt
+ROAD017,Strada Canta,municipal,3.11,asphalt
+ROAD018,Soseaua Rediu,county,5.69,asphalt
+ROAD019,Strada Tabacului,municipal,1.51,asphalt
+ROAD020,Strada Hlincea,local,2.64,asphalt
+ROAD021,Strada Urcusului,local,0.96,asphalt
+ROAD022,VO Iasi Est,local,37.28,asphalt
+ROAD023,Drum Legatura Aeroport Iasi,local,14.43,asphalt
+ROAD024,Centura Iasi,national,12.41,asphalt
+ROAD025,Strada Principala,local,7.67,asphalt
+ROAD026,Pista Copou,local,5.93,asphalt
+ROAD027,Bulevardul Chimiei,county,5.89,asphalt
+ROAD028,Soseaua Stefan cel Mare si Sfant,national,5.47,asphalt
+ROAD029,Strada Padurii,local,5.32,asphalt
+ROAD030,Strada Cicoarei,local,5.15,asphalt
+ROAD031,Strada Regina Maria,municipal,5.05,asphalt
+ROAD032,Centura mica Iasi,local,4.8,asphalt
+ROAD033,Bulevardul Nicolae Iorga,national,4.48,asphalt
+ROAD034,Strada Aurel Vlaicu,municipal,4.44,asphalt
+ROAD035,Aroneanu-Rediu Aldei,county,4.38,asphalt
+ROAD036,Bulevardul Virgil Sahleanu,national,4.32,asphalt

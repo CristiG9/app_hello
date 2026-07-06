@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "road-safety-agent": {
+      "command": "py",
+      "args": [
+        "-m",
+        "road_safety_agent.mcp_server"
+      ],
+      "env": {
+        "GOOGLE_MAPS_API_KEY": "${GOOGLE_MAPS_API_KEY}"
+      }
+    }
+  }
+}

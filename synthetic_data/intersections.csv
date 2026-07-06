@@ -1,0 +1,71 @@
+intersection_id,intersection_name,latitude,longitude
+INT001,Strada Dorobanti x Strada Eternitate x Strada Stroici x Strada Verdes,47.164882,27.603473
+INT002,Strada Constantin Langa x Strada Constantin Mavrocordat x Strada Olga Sturdza x Strada Padurii,47.146331,27.531651
+INT003,Strada Biserica Sfantul Nicolae x Strada Ciresilor x Strada Haznalei x Strada Prof. Anton Nitu,47.141276,27.529173
+INT004,Soseaua Pacurari x Strada Canta x Strada Muntenimii x Strada Pacurari,47.174378,27.551596
+INT005,Fundatura Otelariei x Soseaua Nicolina x Strada Fortus x Strada Principala,47.11672,27.562697
+INT006,Bulevardul Constantin Alexandru Rosetti x Bulevardul Tudor Vladimirescu x Strada Cucu x Strada Eternitate,47.166926,27.59444
+INT007,Bulevardul C.A. Rosetti x Bulevardul Constantin Alexandru Rosetti x Strada Albinet x Strada Brandusa,47.174906,27.588081
+INT008,Strada Verde x Stradela Corbului x Stradela Plugari,47.128824,27.63568
+INT009,Strada Tudor Neculai x Strada Valea Adanca x Strada Veche,47.130765,27.560139
+INT010,Strada Trantomir x Trecatoarea Arhitect Ion Mincu x Trecerea Arhitect Ion Mincu,47.157316,27.58413
+INT011,Strada Sfantul Andrei x Strada Trei Ierarhi x Stradela Alexandru Voda Ipsilanti,47.158089,27.582719
+INT012,Strada Sf Petru x Strada Sfantul Petru x Strada Traian Vuia,47.082893,27.639506
+INT013,Strada Principala x Strada Trandafirilor x Strada Trifoiului,47.096532,27.551434
+INT014,Strada Poienilor x Stradela Caramidari x Stradela Poienilor,47.156389,27.558901
+INT015,Strada Petre Andrei x Strada Profesor Mihai Costachescu x Strada Teodor Codrescu,47.182455,27.56835
+INT016,Strada Pepinierii x Strada Statiunii x Strada Viei,47.139617,27.54582
+INT017,Strada Pacii x Strada Scaricica x Stradela Scaricica,47.174598,27.583719
+INT018,Strada Neculai Zamfirescu Profesor x Strada Profesor Emil Honoriu x Strada Profesor Neculai Zamfirescu,47.136659,27.568603
+INT019,Strada Moldovei x Strada Profesor Anton Sesan x Strada Zimbrului,47.155683,27.592028
+INT020,Strada Mizil x Strada Profesor Ion Paul x Strada Tatarasi,47.162082,27.598493
+INT021,Strada Miron Barnovski x Strada Otilia Cazimir x Stradela Bucsinescu,47.159098,27.59375
+INT022,Strada Mihail Galino x Strada Profesor Eduard Caudella x Trecatoarea Visan,47.111654,27.618137
+INT023,Strada Mihai Eminescu x Strada Sararie x Strada Toma Savescu,47.168832,27.588288
+INT024,Strada Margini x Strada Obreja x Strada Vulturilor,47.162301,27.631206
+INT025,Strada Margaritar x Strada Valea Prisecii x Strada Viorelelor,47.184294,27.49611
+INT026,Strada Manolache Draghici x Strada Mihai Eminescu x Strada Rece,47.167663,27.587407
+INT027,Strada Lutariei x Strada Pinului x Strada Rozelor,47.212097,27.514306
+INT028,Strada Izvor x Strada Panselutei x Strada Principala,47.096555,27.552461
+INT029,Strada Iordachi Lozonschi x Strada Sfantul Petru Movila x Stradela Uzinei Varianta,47.1618,27.577953
+INT030,Strada Ion Creanga x Strada Petre Ispirescu x Strada Tatarasi,47.162558,27.605449
+INT031,Strada Ion Creanga x Strada Petre Ispirescu x Strada Tatarasi,47.162444,27.605465
+INT032,Strada Ioan Matei x Strada Manastirii x Strada Stefan Cortez,47.124083,27.587299
+INT033,Strada Imasului x Strada Parcului x Strada Principala,47.096454,27.525875
+INT034,Strada Grigore Vieru x Strada Mihail Kogalniceanu x Strada Nicolae Balcescu,47.171074,27.582612
+INT035,Strada Grigore Ion Sg x Strada Lupitei x Strada Sergent Grigore Ion,47.171673,27.546097
+INT036,Strada Grigore Ion Sg x Strada Luca Arbore x Strada Sergent Grigore Ion,47.172056,27.5461
+INT037,Strada Grigore Ghica Voda x Strada Grigore Ureche x Strada Sfantul Lazar,47.159524,27.591716
+INT038,Strada Gloriei x Strada Profesor Ion Inculet x Stradela Profesor Ion Inculet,47.13888,27.58175
+INT039,Strada Gheorghe Saulescu x Strada Ivan Petrovici Pavlov x Strada Sfantul Petru Movila,47.162898,27.576089
+INT040,Strada Gheorghe Saulescu x Strada Ivan Petrovici Pavlov x Stradela Silvestru,47.162509,27.576348
+INT041,Strada Garii x Strada Silvestru x Strapungerea Silvestru,47.166032,27.570879
+INT042,Strada Garii x Strada Silvestru x Strapungerea Silvestru,47.16611,27.571071
+INT043,Strada Garii x Strada Sfantul Petru Movila x Strada Zugravi,47.16669,27.572577
+INT044,Strada Fulger x Strada Tatarasi x Stradela Nicorita,47.162576,27.603295
+INT045,Strada Florea x Strada Spital Pascanu x Strada Valter Maracineanu,47.167949,27.601814
+INT046,Strada Fagului x Strada Lujerului x Strada Lutariei,47.212384,27.51225
+INT047,Strada Eugen Statescu x Strada Leon Baliff x Strada Mihail Ralea,47.130775,27.620826
+INT048,Strada Eudoxiu Hurmuzachi x Strada Eudoxiu Hurmuzaki x Strada Ion Nistor,47.184977,27.541678
+INT049,Strada Eroilor x Strada Principala x Strada Tobelor,47.096163,27.545096
+INT050,Strada Elena Doamna x Strada Grigore Ghica Voda x Strada Ornescu,47.160567,27.596897
+INT051,Strada Educatiei x Strada Rozelor x Strada Soimilor,47.216056,27.517913
+INT052,Strada Doctor Victor Babes x Strada Nicolae Istrati x Strada Titu Maiorescu,47.173591,27.568678
+INT053,Strada Doctor Stefan Stinca x Strada Ion Constantin Bratianu x Strada Profesor Constantin Stere,47.166034,27.586013
+INT054,Strada Diminetii x Strada Graniceri x Strada Neptun,47.138955,27.592599
+INT055,Strada Dealul Zorilor x Strada Profesor Antonin Ciolan x Strada Profesor Niculai Popinceanu,47.201638,27.532737
+INT056,Strada Dealu Bucium x Strada Petre Jitaru x Stradela Dealul Bucium,47.126256,27.632341
+INT057,Strada Dacia x Strada Ion Neculce x Strada Romana,47.153732,27.575409
+INT058,Strada Cuza Voda x Strada Manastirea Dancu x Strada Vasile Stroescu,47.163993,27.586063
+INT059,Strada Cuza Voda x Strada Elena Doamna x Strada Sararie,47.164296,27.591439
+INT060,Strada Cucu x Strada Pantelimon x Strada Stihii,47.164896,27.592274
+INT061,Strada Crinului x Strada Editurii x Strada Gloriei,47.100097,27.549871
+INT062,Strada Costache Negruzzi x Strada Gheorghe Saulescu x Strada Saulescu,47.164457,27.578498
+INT063,Strada Costache Negruzzi x Strada Gandu x Strada Petru Rares,47.165374,27.576505
+INT064,Strada Constantin Langa x Strada Scolii x Strada Vasile Alecsandri,47.146141,27.527504
+INT065,Strada Constantin Langa x Strada Mihail Kogalniceanu x Strada Prof. Anton Nitu,47.145851,27.525731
+INT066,Strada Colonel Langa x Strada Sfantul Andrei x Strada Sfantul Petru Movila,47.159939,27.580832
+INT067,Strada Clopotari x Strada Magurei x Strada Profesor Ion Inculet,47.138925,27.582649
+INT068,Strada Ciurchi x Strada Ignat x Strada Vasile Lupu,47.155933,27.624315
+INT069,Strada Cismeaua Pacurari x Strada Florilor x Strada Spinti,47.170943,27.566636
+INT070,Strada Ciric x Strada Deliu x Strada Eternitate,47.164237,27.608747

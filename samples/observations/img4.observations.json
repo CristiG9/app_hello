@@ -1,0 +1,43 @@
+{
+  "location": {
+    "lat": 47.11672,
+    "lon": 27.562697
+  },
+  "visual_findings": [
+    {
+      "signal": "multilane_crossroad_geometry",
+      "confidence": 0.9,
+      "evidence": "The image shows a multi-lane north-south road intersecting with side streets, creating several turning and crossing conflict points.",
+      "risk_weight": 6,
+      "limitation": "Single overhead image cannot confirm signal timing, yielding behavior, or vehicle speeds."
+    },
+    {
+      "signal": "pedestrian_crossing_complexity",
+      "confidence": 0.88,
+      "evidence": "Multiple zebra crossings are visible across wide approaches, including crossings near the main traffic stream and side-street entries.",
+      "risk_weight": 5,
+      "limitation": "Pedestrian volumes, signal protection, and compliance cannot be verified from the image alone."
+    },
+    {
+      "signal": "wide_crossing_distance",
+      "confidence": 0.82,
+      "evidence": "Pedestrians appear to cross several lanes on the main road, with limited visible refuge protection in the center of the crossing.",
+      "risk_weight": 4,
+      "limitation": "Lane widths and refuge dimensions require field measurement."
+    },
+    {
+      "signal": "parking_and_access_near_conflict_area",
+      "confidence": 0.72,
+      "evidence": "Vehicles and access points are visible close to the intersection approaches, which can add turning and visibility conflicts.",
+      "risk_weight": 3,
+      "limitation": "The image does not show whether vehicles are parked legally or temporarily stopped."
+    },
+    {
+      "signal": "possible_sightline_obstruction",
+      "confidence": 0.62,
+      "evidence": "Trees and building edges sit close to some approaches and may reduce visibility near pedestrian crossings and side-street entries.",
+      "risk_weight": 3,
+      "limitation": "Obstruction severity depends on driver eye height, season, and field conditions."
+    }
+  ]
+}

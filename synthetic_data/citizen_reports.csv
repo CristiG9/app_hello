@@ -1,0 +1,177 @@
+report_id,report_date,latitude,longitude,report_type,description,severity_reported,status,nearest_segment_id,nearest_intersection_id
+REP0001,2025-08-28,47.153636,27.699959,signage,Speed limit sign is hidden by vegetation and easy to miss.,medium,new,SEG080,
+REP0002,2025-08-07,47.203896,27.621168,dangerous_crossing,The crossing is placed after a curve and drivers notice it too late.,low,new,SEG081,
+REP0003,2025-07-30,47.188607,27.524499,lighting,Broken lighting near the bus stop makes waiting passengers almost invisible.,high,resolved,SEG072,
+REP0004,2025-07-06,47.200566,27.545105,dangerous_crossing,People leave the bus stop and run across the road without a protected crossing.,medium,new,SEG097,
+REP0005,2026-06-08,47.160372,27.528586,speeding,Repeated hard braking suggests drivers are entering the area too quickly.,medium,new,SEG115,
+REP0006,2025-12-11,47.165155,27.603206,speeding,Vehicles accelerate before the crosswalk instead of slowing down.,high,new,,INT001
+REP0007,2025-07-02,47.146442,27.531323,dangerous_crossing,Children are crossing between moving cars because there is no refuge island.,low,validated,,INT002
+REP0008,2025-10-12,47.141312,27.529627,signage,Priority sign is tilted away from traffic and cannot be read in time.,high,new,,INT003
+REP0009,2026-06-09,47.17418,27.552086,lighting,"Only one lamp works near the crossing, leaving the approach in shadow.",low,validated,,INT004
+REP0010,2025-11-20,47.11683,27.562616,dangerous_crossing,People leave the bus stop and run across the road without a protected crossing.,medium,new,,INT005
+REP0011,2025-09-28,47.154304,27.699459,pothole,Deep road cavity near the wheel track could damage vehicles.,medium,new,SEG080,
+REP0012,2026-05-05,47.203355,27.621731,dangerous_crossing,Children are crossing between moving cars because there is no refuge island.,medium,validated,SEG081,
+REP0013,2025-11-01,47.18863,27.524638,lighting,The area becomes very dark after 21:00 and pedestrians are hard to see.,low,validated,SEG072,
+REP0014,2026-03-31,47.200471,27.545297,pothole,Uneven asphalt creates a strong jolt for buses and motorcycles.,medium,new,SEG097,
+REP0015,2026-05-23,47.160068,27.528409,pothole,Broken pavement and sharp bumps are getting worse after rain.,medium,validated,SEG115,
+REP0016,2025-07-25,47.165264,27.603554,pothole,Deep road cavity near the wheel track could damage vehicles.,low,validated,,INT001
+REP0017,2026-05-29,47.145832,27.53209,dangerous_crossing,Children are crossing between moving cars because there is no refuge island.,low,validated,,INT002
+REP0018,2025-07-26,47.141188,27.528971,speeding,Vehicles accelerate before the crosswalk instead of slowing down.,low,new,,INT003
+REP0019,2025-07-14,47.173909,27.551737,dangerous_crossing,People leave the bus stop and run across the road without a protected crossing.,high,validated,,INT004
+REP0020,2026-02-16,47.116749,27.562798,pothole,Broken pavement and sharp bumps are getting worse after rain.,low,new,,INT005
+REP0021,2025-11-27,47.153712,27.700067,lighting,Drivers are entering the junction with limited night visibility because multiple lamps failed.,low,validated,SEG080,
+REP0022,2025-09-12,47.204236,27.621778,dangerous_crossing,People leave the bus stop and run across the road without a protected crossing.,medium,new,SEG081,
+REP0023,2026-05-18,47.188194,27.523809,pothole,Large pothole in the traffic lane causes sudden swerving.,medium,resolved,SEG072,
+REP0024,2026-05-02,47.200899,27.54439,lighting,Broken lighting near the bus stop makes waiting passengers almost invisible.,medium,new,SEG097,
+REP0025,2025-07-06,47.159415,27.528017,signage,Priority sign is tilted away from traffic and cannot be read in time.,medium,validated,SEG115,
+REP0026,2026-05-20,47.165376,27.603394,lighting,The area becomes very dark after 21:00 and pedestrians are hard to see.,high,validated,,INT001
+REP0027,2025-11-19,47.146634,27.531532,pothole,Deep road cavity near the wheel track could damage vehicles.,medium,validated,,INT002
+REP0028,2025-12-17,47.141676,27.528754,speeding,Heavy vehicles approach too fast when the signal turns green.,high,new,,INT003
+REP0029,2026-06-02,47.174176,27.551754,speeding,Vehicles accelerate before the crosswalk instead of slowing down.,medium,new,,INT004
+REP0030,2025-07-08,47.117177,27.562656,signage,Warning sign is faded and almost invisible at night.,low,new,,INT005
+REP0031,2025-11-12,47.154309,27.700044,signage,Conflicting lane arrows are confusing drivers at the approach.,medium,new,SEG080,
+REP0032,2026-05-27,47.203235,27.621542,lighting,Street lights are out along this stretch and visibility drops sharply.,medium,new,SEG081,
+REP0033,2026-06-17,47.188117,27.524644,dangerous_crossing,Children are crossing between moving cars because there is no refuge island.,medium,new,SEG072,
+REP0034,2025-08-08,47.200816,27.545119,signage,Conflicting lane arrows are confusing drivers at the approach.,low,new,SEG097,
+REP0035,2025-10-31,47.160263,27.529076,lighting,"Only one lamp works near the crossing, leaving the approach in shadow.",low,new,SEG115,
+REP0036,2026-04-16,47.164631,27.603342,dangerous_crossing,The crossing is placed after a curve and drivers notice it too late.,medium,resolved,,INT001
+REP0037,2025-09-14,47.146062,27.531189,speeding,Vehicles accelerate before the crosswalk instead of slowing down.,medium,new,,INT002
+REP0038,2026-05-14,47.14106,27.528747,speeding,Heavy vehicles approach too fast when the signal turns green.,medium,new,,INT003
+REP0039,2026-03-04,47.174013,27.551146,speeding,Vehicles accelerate before the crosswalk instead of slowing down.,medium,new,,INT004
+REP0040,2026-01-13,47.116784,27.562326,pothole,Uneven asphalt creates a strong jolt for buses and motorcycles.,medium,new,,INT005
+REP0041,2026-02-16,47.154021,27.699144,speeding,Repeated hard braking suggests drivers are entering the area too quickly.,medium,validated,SEG080,
+REP0042,2026-04-27,47.203866,27.620822,speeding,Repeated hard braking suggests drivers are entering the area too quickly.,medium,resolved,SEG081,
+REP0043,2026-04-05,47.188593,27.524688,pothole,Deep road cavity near the wheel track could damage vehicles.,medium,validated,SEG072,
+REP0044,2026-03-19,47.20041,27.544409,dangerous_crossing,The crossing is placed after a curve and drivers notice it too late.,medium,resolved,SEG097,
+REP0045,2025-11-30,47.159885,27.528056,pothole,Deep road cavity near the wheel track could damage vehicles.,high,resolved,SEG115,
+REP0046,2026-05-06,47.164709,27.603576,lighting,Street lights are out along this stretch and visibility drops sharply.,high,validated,,INT001
+REP0047,2026-05-01,47.146233,27.53118,pothole,Broken pavement and sharp bumps are getting worse after rain.,medium,validated,,INT002
+REP0048,2025-07-24,47.141706,27.52882,signage,Conflicting lane arrows are confusing drivers at the approach.,high,validated,,INT003
+REP0049,2025-08-02,47.174619,27.551757,speeding,Cars use this straight section like a shortcut and ignore the posted limit.,high,validated,,INT004
+REP0050,2026-04-13,47.116338,27.562401,pothole,Deep road cavity near the wheel track could damage vehicles.,medium,validated,,INT005
+REP0051,2026-02-13,47.130118,27.571138,signage,Priority sign is tilted away from traffic and cannot be read in time.,medium,validated,SEG077,
+REP0052,2026-05-08,47.116517,27.562939,signage,Conflicting lane arrows are confusing drivers at the approach.,medium,validated,,INT005
+REP0053,2026-01-08,47.136916,27.600431,signage,Temporary roadworks sign is missing even though the lane narrows suddenly.,medium,new,SEG056,
+REP0054,2025-09-06,47.143845,27.63155,lighting,The area becomes very dark after 21:00 and pedestrians are hard to see.,medium,resolved,SEG133,
+REP0055,2025-11-29,47.116779,27.562817,speeding,Cars use this straight section like a shortcut and ignore the posted limit.,high,new,,INT005
+REP0056,2026-05-03,47.1541,27.69996,signage,Speed limit sign is hidden by vegetation and easy to miss.,low,new,SEG080,
+REP0057,2026-06-02,47.141022,27.529608,dangerous_crossing,Children are crossing between moving cars because there is no refuge island.,medium,new,,INT003
+REP0058,2025-08-15,47.17445,27.552074,signage,Conflicting lane arrows are confusing drivers at the approach.,high,new,,INT004
+REP0059,2026-01-27,47.15434,27.69894,signage,Temporary roadworks sign is missing even though the lane narrows suddenly.,high,new,SEG080,
+REP0060,2025-12-31,47.141094,27.529637,dangerous_crossing,Pedestrians wait a long time to cross because vehicles do not yield.,medium,validated,,INT003
+REP0061,2026-01-31,47.187807,27.523868,lighting,Broken lighting near the bus stop makes waiting passengers almost invisible.,low,new,SEG072,
+REP0062,2025-07-12,47.193287,27.517917,dangerous_crossing,Children are crossing between moving cars because there is no refuge island.,high,validated,SEG079,
+REP0063,2025-09-12,47.12681,27.568344,signage,Priority sign is tilted away from traffic and cannot be read in time.,medium,validated,SEG012,
+REP0064,2025-10-14,47.154955,27.579236,dangerous_crossing,Pedestrians wait a long time to cross because vehicles do not yield.,high,new,SEG050,
+REP0065,2025-11-22,47.160191,27.528589,dangerous_crossing,Crosswalk markings are faded and drivers rarely slow down.,high,new,SEG115,
+REP0066,2025-10-22,47.098698,27.649155,dangerous_crossing,Crosswalk markings are faded and drivers rarely slow down.,medium,validated,SEG033,
+REP0067,2026-02-25,47.130631,27.570353,signage,Priority sign is tilted away from traffic and cannot be read in time.,medium,new,SEG019,
+REP0068,2026-03-31,47.111422,27.618021,signage,Speed limit sign is hidden by vegetation and easy to miss.,low,resolved,,INT022
+REP0069,2026-03-16,47.212429,27.511829,pothole,Deep road cavity near the wheel track could damage vehicles.,low,validated,,INT046
+REP0070,2025-11-09,47.163885,27.585929,pothole,Pothole cluster near the curb is forcing cars into the next lane.,low,validated,,INT058
+REP0071,2026-02-26,47.15074,27.575716,pothole,Deep road cavity near the wheel track could damage vehicles.,low,validated,SEG126,
+REP0072,2025-08-28,47.154514,27.69923,dangerous_crossing,Crosswalk markings are faded and drivers rarely slow down.,high,resolved,SEG080,
+REP0073,2026-04-01,47.122223,27.565933,pothole,Broken pavement and sharp bumps are getting worse after rain.,high,new,SEG021,
+REP0074,2026-03-19,47.162499,27.605649,dangerous_crossing,People leave the bus stop and run across the road without a protected crossing.,high,new,,INT031
+REP0075,2026-03-29,47.153624,27.575066,dangerous_crossing,Pedestrians wait a long time to cross because vehicles do not yield.,low,validated,,INT057
+REP0076,2026-06-18,47.159231,27.59142,dangerous_crossing,People leave the bus stop and run across the road without a protected crossing.,high,new,,INT037
+REP0077,2025-10-04,47.137751,27.577266,signage,Conflicting lane arrows are confusing drivers at the approach.,medium,new,SEG015,
+REP0078,2026-03-05,47.158745,27.555509,pothole,Pothole cluster near the curb is forcing cars into the next lane.,low,new,SEG111,
+REP0079,2026-05-01,47.139658,27.546043,signage,Speed limit sign is hidden by vegetation and easy to miss.,high,validated,,INT016
+REP0080,2025-08-08,47.13418,27.577865,pothole,Broken pavement and sharp bumps are getting worse after rain.,medium,new,SEG057,
+REP0081,2025-12-21,47.126392,27.568287,pothole,Uneven asphalt creates a strong jolt for buses and motorcycles.,medium,new,SEG013,
+REP0082,2026-06-14,47.146361,27.589845,signage,Warning sign is faded and almost invisible at night.,medium,validated,SEG117,
+REP0083,2025-11-15,47.145855,27.587328,dangerous_crossing,Children are crossing between moving cars because there is no refuge island.,low,resolved,SEG123,
+REP0084,2026-05-22,47.162084,27.599317,lighting,Street lights are out along this stretch and visibility drops sharply.,low,new,SEG036,
+REP0085,2025-10-31,47.10378,27.523445,signage,Conflicting lane arrows are confusing drivers at the approach.,medium,new,SEG087,
+REP0086,2025-11-03,47.162177,27.630709,dangerous_crossing,People leave the bus stop and run across the road without a protected crossing.,low,new,,INT024
+REP0087,2026-03-29,47.15719,27.584443,dangerous_crossing,Pedestrians wait a long time to cross because vehicles do not yield.,low,resolved,,INT010
+REP0088,2026-01-20,47.138818,27.582191,pothole,Large pothole in the traffic lane causes sudden swerving.,medium,new,,INT067
+REP0089,2025-09-03,47.126693,27.568158,signage,Speed limit sign is hidden by vegetation and easy to miss.,medium,validated,SEG012,
+REP0090,2025-10-17,47.168715,27.577493,signage,Priority sign is tilted away from traffic and cannot be read in time.,medium,validated,SEG003,
+REP0091,2025-09-06,47.12033,27.555174,pothole,Deep road cavity near the wheel track could damage vehicles.,medium,validated,SEG094,
+REP0092,2026-06-20,47.155379,27.574021,signage,Warning sign is faded and almost invisible at night.,high,validated,SEG120,
+REP0093,2025-07-21,47.158493,27.555296,pothole,Uneven asphalt creates a strong jolt for buses and motorcycles.,medium,new,SEG111,
+REP0094,2026-05-17,47.172228,27.539678,signage,Warning sign is faded and almost invisible at night.,medium,new,SEG070,
+REP0095,2025-10-22,47.166747,27.572708,dangerous_crossing,Crosswalk markings are faded and drivers rarely slow down.,medium,new,,INT043
+REP0096,2026-03-27,47.095847,27.542472,pothole,Deep road cavity near the wheel track could damage vehicles.,high,new,SEG090,
+REP0097,2025-09-13,47.096472,27.55179,pothole,Pothole cluster near the curb is forcing cars into the next lane.,low,new,SEG095,
+REP0098,2025-08-20,47.165844,27.585936,lighting,The area becomes very dark after 21:00 and pedestrians are hard to see.,medium,new,,INT053
+REP0099,2026-01-30,47.161598,27.59819,speeding,Heavy vehicles approach too fast when the signal turns green.,low,validated,,INT020
+REP0100,2025-08-04,47.166899,27.585165,dangerous_crossing,Pedestrians wait a long time to cross because vehicles do not yield.,high,new,SEG007,
+REP0101,2026-03-10,47.201561,27.532584,lighting,"Only one lamp works near the crossing, leaving the approach in shadow.",low,new,,INT055
+REP0102,2025-11-30,47.20518,27.585584,pothole,Broken pavement and sharp bumps are getting worse after rain.,low,new,SEG066,
+REP0103,2026-01-02,47.161313,27.59667,pothole,Deep road cavity near the wheel track could damage vehicles.,low,new,SEG068,
+REP0104,2026-04-18,47.139875,27.546252,speeding,"Drivers regularly exceed the limit, especially in the evening peak.",medium,validated,,INT016
+REP0105,2026-01-22,47.12995,27.57216,signage,Conflicting lane arrows are confusing drivers at the approach.,low,new,SEG077,
+REP0106,2025-11-11,47.153891,27.634186,signage,Priority sign is tilted away from traffic and cannot be read in time.,medium,new,SEG127,
+REP0107,2025-10-31,47.158759,27.5857,speeding,Heavy vehicles approach too fast when the signal turns green.,medium,new,SEG048,
+REP0108,2026-04-13,47.096635,27.551366,pothole,Large pothole in the traffic lane causes sudden swerving.,low,new,,INT013
+REP0109,2025-10-15,47.164167,27.578996,lighting,The area becomes very dark after 21:00 and pedestrians are hard to see.,medium,new,,INT062
+REP0110,2025-12-10,47.117495,27.630306,pothole,Broken pavement and sharp bumps are getting worse after rain.,medium,validated,SEG035,
+REP0111,2025-11-08,47.158844,27.585484,pothole,Uneven asphalt creates a strong jolt for buses and motorcycles.,medium,validated,SEG048,
+REP0112,2026-05-28,47.103014,27.523081,pothole,Broken pavement and sharp bumps are getting worse after rain.,medium,new,SEG087,
+REP0113,2026-01-31,47.131026,27.559814,signage,Warning sign is faded and almost invisible at night.,low,new,,INT009
+REP0114,2026-06-01,47.146166,27.527893,pothole,Pothole cluster near the curb is forcing cars into the next lane.,medium,new,,INT064
+REP0115,2025-08-11,47.155809,27.488975,dangerous_crossing,Children are crossing between moving cars because there is no refuge island.,high,new,SEG083,
+REP0116,2026-04-16,47.15998,27.541233,signage,Priority sign is tilted away from traffic and cannot be read in time.,low,new,SEG112,
+REP0117,2025-11-21,47.216229,27.517597,speeding,Vehicles accelerate before the crosswalk instead of slowing down.,high,validated,,INT051
+REP0118,2025-09-02,47.162049,27.598197,dangerous_crossing,The crossing is placed after a curve and drivers notice it too late.,high,new,,INT020
+REP0119,2026-01-18,47.173954,27.557346,dangerous_crossing,Children are crossing between moving cars because there is no refuge island.,low,validated,SEG009,
+REP0120,2025-10-28,47.137747,27.576789,dangerous_crossing,Crosswalk markings are faded and drivers rarely slow down.,high,validated,SEG014,
+REP0121,2025-08-11,47.169668,27.543677,signage,Speed limit sign is hidden by vegetation and easy to miss.,low,new,SEG074,
+REP0122,2025-07-08,47.171646,27.546356,signage,Conflicting lane arrows are confusing drivers at the approach.,medium,new,,INT035
+REP0123,2026-04-16,47.108548,27.54917,speeding,Heavy vehicles approach too fast when the signal turns green.,medium,new,SEG096,
+REP0124,2026-06-03,47.209638,27.617135,speeding,Heavy vehicles approach too fast when the signal turns green.,high,resolved,SEG131,
+REP0125,2025-11-12,47.16003,27.528248,dangerous_crossing,The crossing is placed after a curve and drivers notice it too late.,low,new,SEG115,
+REP0126,2026-04-19,47.147007,27.583568,lighting,"Only one lamp works near the crossing, leaving the approach in shadow.",medium,new,SEG125,
+REP0127,2025-07-16,47.202027,27.533051,signage,Priority sign is tilted away from traffic and cannot be read in time.,medium,new,,INT055
+REP0128,2025-09-10,47.211894,27.513934,lighting,Broken lighting near the bus stop makes waiting passengers almost invisible.,high,validated,,INT027
+REP0129,2025-08-19,47.188568,27.561241,pothole,Broken pavement and sharp bumps are getting worse after rain.,medium,resolved,SEG098,
+REP0130,2025-12-14,47.156822,27.558629,signage,Priority sign is tilted away from traffic and cannot be read in time.,medium,new,,INT014
+REP0131,2026-02-07,47.153149,27.57561,signage,Warning sign is faded and almost invisible at night.,medium,validated,SEG116,
+REP0132,2025-11-29,47.145982,27.527719,pothole,Broken pavement and sharp bumps are getting worse after rain.,medium,validated,,INT064
+REP0133,2026-03-12,47.216839,27.633928,dangerous_crossing,Pedestrians wait a long time to cross because vehicles do not yield.,medium,new,SEG132,
+REP0134,2025-08-02,47.169211,27.552589,dangerous_crossing,Crosswalk markings are faded and drivers rarely slow down.,medium,validated,SEG075,
+REP0135,2026-01-20,47.096597,27.552579,dangerous_crossing,People leave the bus stop and run across the road without a protected crossing.,medium,resolved,SEG095,
+REP0136,2026-03-19,47.166234,27.571138,dangerous_crossing,The crossing is placed after a curve and drivers notice it too late.,low,validated,,INT042
+REP0137,2025-06-30,47.162098,27.60536,lighting,Broken lighting near the bus stop makes waiting passengers almost invisible.,high,new,,INT031
+REP0138,2026-01-28,47.163995,27.59577,pothole,Uneven asphalt creates a strong jolt for buses and motorcycles.,high,new,SEG037,
+REP0139,2026-01-23,47.14585,27.526158,speeding,Cars use this straight section like a shortcut and ignore the posted limit.,medium,resolved,,INT065
+REP0140,2026-03-08,47.212139,27.512181,dangerous_crossing,Pedestrians wait a long time to cross because vehicles do not yield.,low,new,,INT046
+REP0141,2026-03-22,47.103699,27.523889,lighting,Broken lighting near the bus stop makes waiting passengers almost invisible.,low,new,SEG087,
+REP0142,2025-12-26,47.18789,27.561609,pothole,Large pothole in the traffic lane causes sudden swerving.,medium,validated,SEG098,
+REP0143,2025-11-27,47.099799,27.549778,pothole,Broken pavement and sharp bumps are getting worse after rain.,medium,new,,INT061
+REP0144,2025-12-08,47.177976,27.577159,lighting,Street lights are out along this stretch and visibility drops sharply.,medium,resolved,SEG060,
+REP0145,2025-11-13,47.130169,27.571591,pothole,Broken pavement and sharp bumps are getting worse after rain.,high,new,SEG077,
+REP0146,2026-04-01,47.126371,27.568677,signage,Priority sign is tilted away from traffic and cannot be read in time.,medium,validated,SEG013,
+REP0147,2026-06-06,47.164168,27.592687,signage,Priority sign is tilted away from traffic and cannot be read in time.,medium,validated,SEG069,
+REP0148,2025-09-06,47.147185,27.583517,lighting,"Only one lamp works near the crossing, leaving the approach in shadow.",medium,new,SEG125,
+REP0149,2026-05-03,47.139945,27.546081,signage,Priority sign is tilted away from traffic and cannot be read in time. Similar issue already logged under REP0079.,medium,duplicate,,INT016
+REP0150,2025-11-03,47.159457,27.528737,lighting,Street lights are out along this stretch and visibility drops sharply. Similar issue already logged under REP0035.,medium,duplicate,SEG115,
+REP0151,2026-03-31,47.112123,27.617991,signage,Warning sign is faded and almost invisible at night. Similar issue already logged under REP0068.,high,duplicate,,INT022
+REP0152,2025-08-08,47.203702,27.621369,dangerous_crossing,Children are crossing between moving cars because there is no refuge island. Similar issue already logged under REP0002.,medium,duplicate,SEG081,
+REP0153,2026-03-06,47.173919,27.551192,speeding,Vehicles accelerate before the crosswalk instead of slowing down. Similar issue already logged under REP0039.,medium,duplicate,,INT004
+REP0154,2026-02-19,47.15396,27.699484,speeding,Cars use this straight section like a shortcut and ignore the posted limit. Similar issue already logged under REP0041.,high,duplicate,SEG080,
+REP0155,2025-12-11,47.164449,27.603872,speeding,Cars use this straight section like a shortcut and ignore the posted limit. Similar issue already logged under REP0006.,high,duplicate,,INT001
+REP0156,2026-01-05,47.141498,27.528874,dangerous_crossing,People leave the bus stop and run across the road without a protected crossing. Similar issue already logged under REP0060.,high,duplicate,,INT003
+REP0157,2025-11-20,47.146151,27.531792,pothole,Pothole cluster near the curb is forcing cars into the next lane. Similar issue already logged under REP0027.,medium,duplicate,,INT002
+REP0158,2026-05-08,47.164953,27.603132,lighting,Street lights are out along this stretch and visibility drops sharply. Similar issue already logged under REP0046.,low,duplicate,,INT001
+REP0159,2025-09-16,47.096762,27.551845,pothole,Large pothole in the traffic lane causes sudden swerving. Similar issue already logged under REP0097.,high,duplicate,SEG095,
+REP0160,2026-02-01,47.162041,27.598832,speeding,Vehicles accelerate before the crosswalk instead of slowing down. Similar issue already logged under REP0099.,medium,duplicate,,INT020
+REP0161,2025-08-02,47.17407,27.551098,speeding,Heavy vehicles approach too fast when the signal turns green. Similar issue already logged under REP0049.,high,duplicate,,INT004
+REP0162,2025-08-05,47.166528,27.586262,dangerous_crossing,Crosswalk markings are faded and drivers rarely slow down. Similar issue already logged under REP0100.,high,duplicate,SEG007,
+REP0163,2025-09-03,47.126566,27.567822,signage,Conflicting lane arrows are confusing drivers at the approach. Similar issue already logged under REP0089.,high,duplicate,SEG012,
+REP0164,2025-09-14,47.126592,27.56814,signage,Temporary roadworks sign is missing even though the lane narrows suddenly. Similar issue already logged under REP0063.,high,duplicate,SEG012,
+REP0165,2025-11-14,47.153622,27.634082,signage,Warning sign is faded and almost invisible at night. Similar issue already logged under REP0106.,medium,duplicate,SEG127,
+REP0166,2025-10-22,47.09834,27.649229,dangerous_crossing,The crossing is placed after a curve and drivers notice it too late. Similar issue already logged under REP0066.,low,duplicate,SEG033,
+REP0167,2025-11-01,47.158307,27.585731,speeding,Vehicles accelerate before the crosswalk instead of slowing down. Similar issue already logged under REP0107.,medium,duplicate,SEG048,
+REP0168,2026-03-22,47.162768,27.605838,dangerous_crossing,Children are crossing between moving cars because there is no refuge island. Similar issue already logged under REP0074.,medium,duplicate,,INT031
+REP0169,2026-04-30,47.203882,27.621299,speeding,"Drivers regularly exceed the limit, especially in the evening peak. Similar issue already logged under REP0042.",high,duplicate,SEG081,
+REP0170,2025-10-18,47.155441,27.5791,dangerous_crossing,Children are crossing between moving cars because there is no refuge island. Similar issue already logged under REP0064.,medium,duplicate,SEG050,
+REP0171,2026-06-16,47.146428,27.590099,signage,Temporary roadworks sign is missing even though the lane narrows suddenly. Similar issue already logged under REP0082.,high,duplicate,SEG117,
+REP0172,2026-01-24,47.139049,27.582189,pothole,Pothole cluster near the curb is forcing cars into the next lane. Similar issue already logged under REP0088.,low,duplicate,,INT067
+REP0173,2026-06-06,47.174231,27.551161,speeding,"Drivers regularly exceed the limit, especially in the evening peak. Similar issue already logged under REP0029.",low,duplicate,,INT004
+REP0174,2025-09-10,47.120367,27.555533,pothole,Deep road cavity near the wheel track could damage vehicles. Similar issue already logged under REP0091.,medium,duplicate,SEG094,
+REP0175,2026-06-18,47.188683,27.524058,dangerous_crossing,The crossing is placed after a curve and drivers notice it too late. Similar issue already logged under REP0033.,medium,duplicate,SEG072,
+REP0176,2025-08-02,47.188321,27.524839,lighting,The area becomes very dark after 21:00 and pedestrians are hard to see. Similar issue already logged under REP0003.,medium,duplicate,SEG072,

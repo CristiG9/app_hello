@@ -1,0 +1,36 @@
+{
+  "location": {
+    "lat": 47.151209,
+    "lon": 27.587428
+  },
+  "visual_findings": [
+    {
+      "signal": "large_roundabout",
+      "confidence": 0.9,
+      "evidence": "Image interpreter observes a large roundabout with broad entries and exits.",
+      "risk_weight": 5,
+      "limitation": "Single satellite snapshot; field validation required."
+    },
+    {
+      "signal": "wide_crossing_distance",
+      "confidence": 0.8,
+      "evidence": "Several crossings span wide approach lanes near the roundabout.",
+      "risk_weight": 5,
+      "limitation": "Exact crossing distance should be measured from GIS or field data."
+    },
+    {
+      "signal": "parking_near_conflict_area",
+      "confidence": 0.72,
+      "evidence": "Parked vehicles are visible close to the circulatory roadway and exits.",
+      "risk_weight": 3,
+      "limitation": "Parking legality and sight-line impact need field review."
+    },
+    {
+      "signal": "high_vehicle_presence",
+      "confidence": 0.8,
+      "evidence": "Multiple vehicles are present on most approaches in the image snapshot.",
+      "risk_weight": 4,
+      "limitation": "Single image snapshot does not provide traffic volume over time."
+    }
+  ]
+}

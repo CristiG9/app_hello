@@ -1,0 +1,36 @@
+{
+  "location": {
+    "lat": null,
+    "lon": null
+  },
+  "visual_findings": [
+    {
+      "signal": "large_roundabout",
+      "confidence": 0.9,
+      "evidence": "Image interpreter observes a large roundabout with several approach arms.",
+      "risk_weight": 5,
+      "limitation": "Single satellite snapshot; field validation required."
+    },
+    {
+      "signal": "multi_lane_weaving",
+      "confidence": 0.84,
+      "evidence": "Multiple lanes feed into the circulatory roadway and create merge/weave conflicts.",
+      "risk_weight": 5,
+      "limitation": "Lane-level interpretation should be validated in field review."
+    },
+    {
+      "signal": "visible_pedestrian_crossings",
+      "confidence": 0.78,
+      "evidence": "Several zebra crossings are visible near roundabout entries and exits.",
+      "risk_weight": 4,
+      "limitation": "Satellite imagery cannot confirm signal timing or driver yielding behavior."
+    },
+    {
+      "signal": "high_vehicle_presence",
+      "confidence": 0.82,
+      "evidence": "Many vehicles are visible on the approaches and inside the junction.",
+      "risk_weight": 4,
+      "limitation": "Single image snapshot does not provide traffic volume over time."
+    }
+  ]
+}
